@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Propose a development task
+    url: https://github.com/Oleksii-Gavrylenko-Evolving-Solutions/tasks/issues/new?template=task-proposal.yml
+    about: New work must be proposed and approved in the tasks repository before implementation.
