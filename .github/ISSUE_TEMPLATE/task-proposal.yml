@@ -2,6 +2,7 @@ name: Task Proposal
 description: Propose a task for review. Do NOT start implementation until this issue is marked Approved.
 title: "[Proposal]: "
 labels: ["approval-needed"]
+projects: ["Oleksii-Gavrylenko-Evolving-Solutions/2"]
 body:
   - type: markdown
     attributes:
