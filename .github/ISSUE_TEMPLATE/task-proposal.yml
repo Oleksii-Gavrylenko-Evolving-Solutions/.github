@@ -48,7 +48,7 @@ body:
     attributes:
       label: Acceptance Criteria
       description: How will we verify the task is complete? Use a checklist.
-      value: |
+      placeholder: |
         - [ ]
         - [ ]
         - [ ]
