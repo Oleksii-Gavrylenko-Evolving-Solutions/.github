@@ -1,0 +1,76 @@
+name: Task Proposal
+description: Propose a task for review. Do NOT start implementation until this issue is marked Approved.
+title: "[Proposal]: "
+labels: ["approval-needed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you start:** fill in every required field. The owner will review this proposal and either
+        approve it, request changes, or decline it. **Do not create a branch or write code until the status is Approved.**
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What are we trying to achieve? Why does this matter?
+      placeholder: e.g. Reduce page load time of the search results page.
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Task Description
+      description: What exactly needs to be done? Be specific about scope, and what is out of scope.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: Expected Result
+      description: What should the final deliverable look like?
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Proposed Implementation
+      description: How do you intend to approach it? List the files/components you expect to touch, libraries, and any risks.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: How will we verify the task is complete? Use a checklist.
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: effort
+    attributes:
+      label: Estimated Effort
+      description: "Small: < 1 day · Medium: 1–3 days · Large: 3–5 days · Extra Large: > 1 week"
+      options:
+        - Small
+        - Medium
+        - Large
+        - Extra Large
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and References
+      description: Optional. Related issues, PRs, docs, designs, or anything this task depends on.
+    validations:
+      required: false
